@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.siliconfloor/silicon-floor",
   "title": "Silicon Floor",
-  "description": "AI & chip stocks for agents: who owns, buys, sells, lends — pre-IPOs too, straight from SEC filings.",
-  "version": "1.10.0",
+  "description": "AI & chip stocks for agents: who owns, buys, sells and lends, pre-IPOs too, from SEC filings.",
+  "version": "1.10.1",
   "websiteUrl": "https://siliconfloor.com/docs/mcp",
   "repository": {
     "url": "https://github.com/Baptoshi/silicon-floor",

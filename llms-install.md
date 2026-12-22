@@ -26,7 +26,7 @@ Add this to `cline_mcp_settings.json`:
 
 ## Clients that can only run a command
 
-Some clients will not take a URL. For those, a bridge on npm forwards stdio to the same hosted server — nothing is
+Some clients will not take a URL. For those, a bridge on npm forwards stdio to the same hosted server; nothing is
 installed permanently, and there is still no key:
 
 ```json

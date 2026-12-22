@@ -2,7 +2,7 @@
 
 # Silicon Floor
 
-**Who owns AI stocks, who's buying, who's selling — every answer sourced.**
+**Who owns AI stocks, who's buying, who's selling: every answer sourced.**
 The research terminal for your AI agent: who owns AI and semiconductor stocks, what insiders and funds buy and sell,
 financials as filed, short interest, dividends and the sector's market cap, with every SEC figure linked to its
 filing. Free, no account, no API key.
@@ -36,13 +36,15 @@ plugin, a GitHub Copilot CLI plugin, a Gemini CLI extension and a research skill
 - **Are short sellers piling in?** FINRA short interest every two weeks, and the short float on a float counted from
   SEC filings, every holder taken out named.
 - **Who buys from whom, who lends to whom?** The customers companies name, the contracts their filings disclose (value,
-  term, megawatts), who acquired whom, and the banks behind each credit facility, with when it was signed and when it
-  ends, as filed.
-- **What is a private AI company worth before its IPO?** Anthropic's S-1 read in full, and served like a listed
-  company: every funding round per common share of today and the value it implies, its financial statements (quarters,
-  half years and audited years: revenue, cash, cash flow), who owns it (its principal stockholders, officers and
-  directors, and what Amazon and Google hold), what it has committed to spend with each cloud and chip supplier, and who
-  finances it — its credit facility and the notes Google, Amazon and Broadcom have agreed to buy.
+  term, megawatts), who acquired whom, the stakes companies declare in each other (amount invested, carrying value,
+  shares held), and the banks behind each credit facility, with when it was signed and when it ends, as filed.
+- **What is a private AI company worth before its IPO?** Its S-1 read in full, and served like a listed company: every
+  funding round per common share of today and the value it implies, its financial statements (quarters, half years and
+  audited years), who owns it (its principal stockholders, officers and directors, and what investors such as Amazon
+  and Google hold), what it has committed to spend with each cloud and chip supplier, and who finances it.
+  Anthropic's, read from its S-1 to its listing as ANT on November 19, 2026, stays on its page: its funding rounds
+  next to its share price, its 409A values, the named buyers of its concurrent private placement, and when its
+  locked-up shares can be sold.
 - **Where does the revenue come from?** By segment, region and product, the customers a company depends on, and what it
   guided for against what it then reported.
 - **What does it owe?** Debt as the balance sheet presents it, instrument by instrument with rates and maturities, and
@@ -115,7 +117,7 @@ Silicon Floor and enter `https://siliconfloor.com/mcp` as a public endpoint.
 }
 ```
 
-**A client that only runs commands**, through the bridge on npm — it forwards stdio to the same hosted server,
+**A client that only runs commands**, through the bridge on npm: it forwards stdio to the same hosted server,
 nothing is installed and no key is needed:
 
 ```json
@@ -153,6 +155,20 @@ Their full reference is in [`skills/silicon-floor-research/references/tools.md`]
 
 Answers only gain fields. When a field changes name or meaning, it is listed here.
 
+- **1.10.1** (December 22, 2026)
+  - `get_company`: `lockup`, when the locked-up shares of a newly listed company can be sold, step by step, with the
+    dates its prospectus and its earnings releases set; `concurrentPrivatePlacement`, the named buyers of a private
+    placement sold with the IPO.
+  - `get_company`, `get_ownership` and `get_financials`: `beforeListing`, for a company listed after its prospectus was
+    read, what the prospectus said before the listing (funding rounds, capital, stockholders, the IPO price against the
+    last round).
+  - `get_company` and `get_financials`: `announcedQuarter`, the quarter a company has just reported in its earnings
+    release, before its 10-Q (unaudited, checked against its own earlier filings).
+  - `get_relationships`: `declaredHoldings` on an `invests_in` link, the stakes a company states in another in its own
+    reports (amount invested, carrying or fair value, shares held, share of the investee), each with its date and filing.
+  - `get_ownership`: `coverage.listedAfterQuarterRead` for a company listed after the last 13F quarter read in full, which
+    no fund manager has reported yet.
+  - The research skill follows: Anthropic is listed as ANT since November 19, 2026.
 - **1.10.0** (October 28, 2026)
   - `get_signals`: `window` adds `total`, how many signals the log holds for the request whatever the `limit`, and
     `loggedSince`, the first session it holds (the five-year figures are the replayed scorecard).
@@ -178,7 +194,7 @@ Answers only gain fields. When a field changes name or meaning, it is listed her
   - The map of `get_market` refuses a date before the sessions it keeps instead of returning the first one;
     `what_changed` says when a whole window lies beyond its 90 days.
 - **1.7.0** (October 28, 2026)
-  - `get_company`, `compare_companies`, `screen_companies`: `basis` says which period each figure covers — revenue
+  - `get_company`, `compare_companies`, `screen_companies`: `basis` says which period each figure covers: revenue
     growth and margins are the latest quarter's (growth against the same quarter a year earlier) and `revenueTtm` the
     last four quarters, or `fiscal year`; `basisMeaning` and each answer's note explain it.
   - An unknown segment or sector is refused with the list of segments; `what_changed` refuses a blank `since` or

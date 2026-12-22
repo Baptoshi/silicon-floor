@@ -2,7 +2,7 @@
   "name": "siliconfloor-mcp",
   "version": "1.4.0",
   "mcpName": "com.siliconfloor/silicon-floor",
-  "description": "Who owns AI and chip stocks, who's buying and selling — every figure from SEC filings, cited. Bridges a stdio MCP client to the hosted Silicon Floor server.",
+  "description": "Who owns AI and chip stocks, who's buying and selling, every figure from SEC filings, cited. Bridges a stdio MCP client to the hosted Silicon Floor server.",
   "keywords": [
     "mcp",
     "modelcontextprotocol",
