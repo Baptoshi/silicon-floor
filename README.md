@@ -9,6 +9,8 @@ filing. Free, no account, no API key.
 
 [siliconfloor.com](https://siliconfloor.com) · [Documentation](https://siliconfloor.com/docs/mcp) · MCP server: `https://siliconfloor.com/mcp`
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-baptoshi-silicon-floor-f8b0a01a/badge.svg)](https://www.tensorblock.co/mcp/servers/github-baptoshi-silicon-floor-f8b0a01a)
+
 [![Install in VS Code](https://img.shields.io/badge/VS_Code-Install_Silicon_Floor-0098FF?style=flat-square)](https://insiders.vscode.dev/redirect?url=vscode%3Amcp%2Finstall%3F%257B%2522name%2522%253A%2522siliconfloor%2522%252C%2522type%2522%253A%2522http%2522%252C%2522url%2522%253A%2522https%253A%252F%252Fsiliconfloor.com%252Fmcp%2522%257D)
 [![Install in Cursor](https://cursor.com/deeplink/mcp-install-dark.svg)](https://cursor.com/en/install-mcp?name=siliconfloor&config=eyJ1cmwiOiJodHRwczovL3NpbGljb25mbG9vci5jb20vbWNwIn0%3D)
 [![Add to LM Studio](https://files.lmstudio.ai/deeplink/mcp-install-light.svg)](https://lmstudio.ai/install-mcp?name=siliconfloor&config=eyJ1cmwiOiJodHRwczovL3NpbGljb25mbG9vci5jb20vbWNwIn0=)
