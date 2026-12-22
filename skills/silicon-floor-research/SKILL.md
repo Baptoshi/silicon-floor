@@ -1,6 +1,6 @@
 ---
 name: silicon-floor-research
-description: Research AI and semiconductor stocks with the Silicon Floor MCP tools and answer with dated, sourced figures: financial statements and debt as filed with the SEC, who owns the shares (13F, 13D/G, insiders, funds) and who moved, who buys from and lends to whom, guidance, FINRA short interest, dividends, SEC filings, what changed since a date, the sector as one market, and AI companies that filed to go public. Use for questions about chip, semiconductor, AI infrastructure, data-center, cloud or AI-software companies (NVIDIA, TSMC, Broadcom, AMD, Palantir, Anthropic…). Do not use to place trades, for crypto or companies outside the tracked universe, or to give personal investment advice.
+description: "Research AI and semiconductor stocks with the Silicon Floor MCP tools and answer with dated, sourced figures: financial statements and debt as filed with the SEC, who owns the shares (13F, 13D/G, insiders, funds) and who moved, who buys from and lends to whom, guidance, FINRA short interest, dividends, SEC filings, what changed since a date, the sector as one market, and AI companies that filed to go public. Use for questions about chip, semiconductor, AI infrastructure, data-center, cloud or AI-software companies (NVIDIA, TSMC, Broadcom, AMD, Palantir, Anthropic…). Do not use to place trades, for crypto or companies outside the tracked universe, or to give personal investment advice."
 ---
 
 # Silicon Floor stock research
